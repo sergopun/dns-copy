@@ -1,0 +1,29 @@
+#a{
+    margin-left:500px ;
+}
+#e{
+    margin-left: 200px;
+}
+#t{
+    margin-left: 450px;
+    margin-bottom: 50px;
+}
+#img{width: 1500px;
+height: 300px;margin-left: 200px;
+}
+.sigma{display: grid;
+grid-template-columns: repeat(5, 300px);
+grid-template-rows:450px ;
+margin-left: 200px;margin-top: 140px;}
+header{
+    background-color: orange;
+    text-align: center;
+    color: black;
+    padding: 30px;
+    width: 1900px;
+    height: 400px;
+    margin-top: 200px;
+}
+.dod{display: grid;
+grid-template-columns: repeat(5,400px);
+grid-template-rows: 500px;}
